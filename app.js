@@ -6,8 +6,15 @@ const TimeLable = document.querySelector("#TimeLable");
 const StrikesLable = document.querySelector("#StrikesLable");
 const NoteP=document.querySelector("#NoteP")
 const H2P=document.querySelector("#H2P")
-
+const options = document.querySelectorAll('input[name="difficulty"]');
 const Holes = document.querySelectorAll(".hole");
+
+let diffuclty =  "Easy"; 
+options.forEach(option => {
+    option.addEventListener('change', () => {
+         diffuclty = option.value; 
+    });
+});
 
 let Score = 0;
 let timeLeft = 60;
@@ -17,6 +24,13 @@ let HitTimerId = null;
 let activeHole = null;
 let gameRunning = false;
 let lose=false
+
+ 
+options.forEach(option => {
+    option.addEventListener('change', () => {
+        console.log(option.value);
+    });
+});
 
 function moles() {
     if (!gameRunning) return;
@@ -28,12 +42,17 @@ function moles() {
 
     const randomNumber = Math.floor(Math.random() * 10);
     const randomHole = Holes[randomNumber];
+    const randomTarget= Math.floor(Math.random() * 2);
 
     activeHole = randomHole;
+    if(randomTarget===1){
     randomHole.style.backgroundImage = 'url("assets/mole.png")';
-
+    }else{
+            randomHole.style.backgroundImage = 'url("assets/rabbit.png")';
+    }
     randomHole.onclick = () => {
         if (!gameRunning || activeHole !== randomHole) return;
+        if(randomTarget===1){
         playHitSound();
 
         Score += 100;
@@ -45,12 +64,37 @@ function moles() {
 
         clearTimeout(HitTimerId);
         HitTimerId = setTimeout(moles, 500);
+        }else{
+        playHitSound();
+
+        Score -= 100;
+        ScoreLable.textContent = "Score: " + Score;
+        randomHole.onclick=null
+        
+
+        randomHole.style.backgroundImage = 'url("assets/hit_rabbit.png")';
+
+        clearTimeout(HitTimerId);
+        HitTimerId = setTimeout(moles, 500);
+            
+
+        }
  
     };
 
+    let speed = 0;
+
+if (diffuclty === "Easy") {
+    speed = 1600;
+} else if (diffuclty === "Medium") {
+    speed = 1000;
+} else {
+    speed = 500;
+}
+
 
     HitTimerId = setTimeout(() => {
-        if (activeHole === randomHole && gameRunning) {
+        if (activeHole === randomHole && gameRunning && randomTarget ===1) {
             Strikes++;
             StrikesLable.textContent = "Strikes: " + Strikes; 
         }
@@ -60,7 +104,7 @@ function moles() {
             endGame()
         }
          moles();
-    }, 1200);
+    }, speed);
 }
 
 function updateTimer() {

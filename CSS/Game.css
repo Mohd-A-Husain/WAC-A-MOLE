@@ -13,7 +13,7 @@ body {
     top: 25%;
     left: 50%;
     transform: translate(-48%, -50%);
-    width: 600px;
+    width: 800px;
     max-width: 85%;
     padding: 25px;
     box-sizing: border-box;
@@ -26,6 +26,7 @@ body {
     text-align: center;
     line-height: 1.5;
     visibility: visible;
+    
 }
 
 #Note h2 {
