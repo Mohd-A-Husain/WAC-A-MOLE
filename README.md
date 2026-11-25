@@ -1,15 +1,48 @@
 ## Project Planning
 
 - [Project board]([PASTE-YOUR-BOARD-URL-HERE](https://github.com/users/Mohd-A-Husain/projects/1))
-<img width="2352" height="1316" alt="Untitled-2026-11-16-2002" src="https://github.com/user-attachments/assets/f86b208a-54b8-4625-8717-6576b267d63d" />
+<img width="1710" height="1112" alt="Screenshot 2026-11-25 at 4 42 38 PM" src="https://github.com/user-attachments/assets/813b2ef4-7ecf-495e-8df3-4299e04828ea" />
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Game Description 
 
-You have 9 rabbit holes and randomly from one of these holes the rabbit will peek his head to see what you are doing and he will only peek for few seconds within that time you should hit him and every time you get a hit your score will increase and if you miss the left attempts will be decreased and the total socre will decrease if you still have attempts and the time is done you will win other wise you will lose.
+# 🐰 Whack-a-Mole:
 
-### Sprint 
+Welcome to the game! Get ready for a fun and fast-paced challenge where your reflexes and accuracy will be put to the test!
 
-Goal: the player can hit the rabbit when he appears and the score increase and if he miss the score will decrease and he should be able to win or lose 
+## 🎮 How to Play
+- Watch the holes carefully. A mole or a rabbit will randomly pop up!
+- **Hit the moles** to earn 100 points.
+- **Avoid hitting the rabbits!** Hitting a rabbit will cost you 100 points.
+- Don't let the moles escape! Every missed mole counts as a strike.
+- Reach 3 strikes and it's Game Over!
 
+## ⏱️ The Challenge
+You have **60 seconds** to score as many points as possible. Can you beat the clock?
+
+## ⭐ Choose Your Difficulty
+- **Easy:** More time to react.
+- **Medium:** A faster challenge.
+- **Hard:** Test your reflexes at full speed!
+
+## 🏆 Your Goal
+Get the highest score possible, avoid the rabbits, and try to survive until the timer runs out.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## 🎨 Credits
+
+Special thanks to **ChatGPT by OpenAI** for helping with the creation and design of the game's visual assets, including the characters, backgrounds, illustrations, and sound effects.
+
+Thank you for helping bring this little game to life! 🐰🐹
+
+## 🤝 Special Thanks
+
+A special thank you to the **GA Team** for their support, guidance, and contributions throughout the development of this game. Your help and encouragement made this project even more enjoyable to create!
+
+**Thank you for being part of this journey!**
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Start: 16 Nov
 End: 24 Nov
