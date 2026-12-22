@@ -1,73 +1,128 @@
-# 🐰 Whack-a-Mole
 
-## 📋 Project Planning
+# 🎮 Whack-a-Mole
 
-- [Project Board](https://github.com/users/Mohd-A-Husain/projects/1)
+A fast-paced, interactive browser-based game that challenges players' reflexes, accuracy, and decision-making skills. Built using vanilla JavaScript, HTML5, and CSS3.
 
-![Project Planning Screenshot](https://github.com/user-attachments/assets/813b2ef4-7ecf-495e-8df3-4299e04828ea)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+
+## 🔗 Live Demo
+
+Experience the game directly in your browser.
+
+[![Play Game](https://img.shields.io/badge/PLAY_GAME-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohd-a-husain.github.io/WAC-A-MOLE/)
 
 ---
 
-## 🎮 Game Description
+## 📖 Overview
 
-Welcome to **Whack-a-Mole!** Get ready for a fun and fast-paced challenge where your reflexes and accuracy will be put to the test!
+Whack-a-Mole is a browser-based adaptation of the classic arcade game, featuring a unique twist: players must distinguish between moles and rabbits while racing against the clock.
 
-### 🐰 How to Play
+The project demonstrates fundamental front-end development concepts, including DOM manipulation, event handling, game state management, timers, conditional logic, and interactive user interface design.
 
-- Watch the holes carefully. A mole or a rabbit will randomly pop up!
-- **Hit the moles** to earn 100 points.
-- **Avoid hitting the rabbits!** Hitting a rabbit will cost you 100 points.
-- Don't let the moles escape! Every missed mole counts as a strike.
-- Reach 3 strikes and it's Game Over!
+---
 
-### ⏱️ The Challenge
+## ✨ Key Features
 
-You have **60 seconds** to score as many points as possible. Can you beat the clock?
+- Interactive and dynamic gameplay.
+- Randomized mole and rabbit appearances.
+- Real-time scoring system.
+- Three difficulty levels.
+- 60-second countdown timer.
+- Strike-based game-over system.
+- Custom visual assets and sound effects.
+- Browser-based gameplay with no installation required.
 
-### ⭐ Choose Your Difficulty
+---
 
-- **Easy:** More time to react.
-- **Medium:** A faster challenge.
-- **Hard:** Test your reflexes at full speed!
+## 🕹️ How to Play
 
-### 🏆 Your Goal
+The objective is to achieve the highest possible score before the timer expires while avoiding penalties and missed moles.
 
-Get the highest score possible, avoid the rabbits, and try to survive until the timer runs out!
+| Action | Result |
+|---|---|
+| 🐹 Hit a mole | +100 points |
+| 🐰 Hit a rabbit | -100 points |
+| ❌ Miss a mole | +1 strike |
+| ⚠️ Reach 3 strikes | Game Over |
+| ⏱️ Time limit | 60 seconds |
 
-### 🎯 Play the Game
+### Difficulty Levels
 
-[**Click here to play Whack-a-Mole!**](https://mohd-a-husain.github.io/WAC-A-MOLE/)
+| Difficulty | Description |
+|---|---|
+| 🟢 Easy | Slower gameplay with more time to react. |
+| 🟡 Medium | Faster gameplay requiring greater accuracy. |
+| 🔴 Hard | A high-speed challenge that tests your reflexes. |
+
+Stay focused, avoid the rabbits, and beat the clock!
 
 ---
 
 ## 🛠️ Technologies Used
 
-- HTML
-- CSS
-- JavaScript
+| Technology | Purpose |
+|---|---|
+| HTML5 | Game structure and layout |
+| CSS3 | Styling and visual presentation |
+| JavaScript (ES6+) | Game logic, interactions, timers, and scoring |
+| Git & GitHub | Version control and source code management |
+| GitHub Projects | Project planning and task management |
+| GitHub Pages | Application deployment and hosting |
 
 ---
 
-## 🎨 Credits
+## 🧠 Technical Concepts
 
-Special thanks to **ChatGPT by OpenAI** for helping with the creation and design of the game's visual assets, including the characters, backgrounds, illustrations, and sound effects.
+This project demonstrates practical experience with:
 
-Thank you for helping bring this little game to life! 🐰🐹
-
-## 🤝 Special Thanks
-
-A special thank you to the **GA Team** for their support, guidance, and contributions throughout the development of this game.
-
-Your help and encouragement made this project even more enjoyable to create!
-
-**Thank you for being part of this journey!**
+- DOM manipulation.
+- JavaScript event listeners.
+- Randomized game mechanics.
+- State and score management.
+- JavaScript timers and intervals.
+- Conditional logic.
+- Dynamic user interface updates.
+- Audio and visual asset integration.
+- Project planning and version control.
+- Static website deployment.
 
 ---
 
-## 🚀 Next Steps
+## 📋 Project Planning
 
-- Develop a mobile version of the game.
-- Improve the game's mobile responsiveness.
+The project was planned and organized using GitHub Projects to manage development tasks, milestones, and progress.
+
+[View Project Board](https://github.com/users/Mohd-A-Husain/projects/1)
+
+### Planning Board
+
+![Project Planning Screenshot](https://github.com/user-attachments/assets/813b2ef4-7ecf-495e-8df3-4299e04828ea)
+
+---
+
+## 💻 Getting Started
+
+To run the project locally, clone the repository:
+
+```bash
+git clone https://github.com/Mohd-A-Husain/WAC-A-MOLE.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd WAC-A-MOLE
+```
+
+Open `index.html` in your preferred web browser.
+
+Alternatively, use the Live Server extension in Visual Studio Code.
+
+No additional dependencies or package installations are required.
 
 ---
 
@@ -75,6 +130,45 @@ Your help and encouragement made this project even more enjoyable to create!
 
 | Milestone | Date |
 |---|---|
-| Start Date | 16 November 2026 |
-| Completion Date | 24 November 2026 |
+| Project Start | November 16, 2026 |
+| Project Completion | November 24, 2026 |
+| Development Duration | 8 days |
 
+---
+
+## 🎨 Credits & Acknowledgements
+
+### AI-Assisted Creative Assets
+
+Special thanks to [ChatGPT by OpenAI](https://openai.com/) for assisting with the creation and design of the game's creative assets, including:
+
+- Character designs.
+- Backgrounds and illustrations.
+- Visual concepts.
+- Sound effects.
+
+### General Assembly
+
+Special thanks to the **General Assembly (GA) Team** for their guidance, support, encouragement, and valuable feedback throughout the development of this project.
+
+---
+
+## 👨‍💻 Developer
+
+**Mohamed Husain**
+
+Developed as part of my software engineering learning journey, applying front-end development fundamentals to create an interactive browser-based gaming experience.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Mohd--A--Husain-181717?style=for-the-badge&logo=github)](https://github.com/Mohd-A-Husain)
+
+---
+
+<div align="center">
+
+### ⭐ Enjoyed the project?
+
+If you enjoyed playing the game or exploring the source code, consider giving this repository a star!
+
+**Designed & Developed by Mohamed Husain**
+
+</div>
